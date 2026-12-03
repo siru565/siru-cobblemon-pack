@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.10",
-    "sha256":  "3e1ee0bf4c3ea296f0e30777406b60950df621c93f3a40d1fcd197ef2881ee41",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/a9602ee9720799a6c10ba2109064a2e505a8dc03/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.2.11",
+    "sha256":  "cb0d661cbc7866acfa525732193ce8dc8ad21925142dd662ac334ec5cc47e934",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/5a41d24c3b939ea6e93aa7693de50bfa0a19894d/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "서버가 열리면 런처 디자인의 예쁜 알림 창이 오른쪽 아래에 떠요 ([게임 시작]을 누르면 바로 시작),'컴퓨터 켤 때 서버 알림 받기'가 기본으로 켜져요. 필요 없으면 설정에서 꺼 주세요"
+                  "런처를 닫을 때 나오던 윈도우 알림을 런처 전용 알림 카드로 바꿨어요,서버 열림 알림도 런처 전용 카드로 떠요"
               ],
     "history":  [
                     {
@@ -109,6 +109,12 @@
                         "version":  "1.2.10",
                         "notes":  [
                                       "서버가 열리면 런처 디자인의 예쁜 알림 창이 오른쪽 아래에 떠요 ([게임 시작]을 누르면 바로 시작),'컴퓨터 켤 때 서버 알림 받기'가 기본으로 켜져요. 필요 없으면 설정에서 꺼 주세요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.2.11",
+                        "notes":  [
+                                      "런처를 닫을 때 나오던 윈도우 알림을 런처 전용 알림 카드로 바꿨어요,서버 열림 알림도 런처 전용 카드로 떠요"
                                   ]
                     }
                 ]
