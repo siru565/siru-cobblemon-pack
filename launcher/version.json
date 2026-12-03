@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.8",
-    "sha256":  "52e0a4dbd9e8255c2f6aa0f0609b69535e585de68c1dfde2fc8ea931acdaf5ec",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/0f98d51cb5b12fcc1180167fe1cf345b0852c779/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.2.9",
+    "sha256":  "ea7e8b071f4393d9981f2858c4e4b090758c403eaf62a8e6692c1caead41cfd1",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/5f8a9bc02cf58878a38a11986770e009d6658d97/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "런처에서 내 오늘의 퀘스트 진행도와 받을 보상을 볼 수 있어요,퀘스트는 이 PC에서 로그인한 계정 기준으로 보여요"
+                  "런처를 닫으면 오른쪽 아래 아이콘으로 숨어서, 서버가 열리면 윈도우 알림으로 알려 줘요 (완전히 끄기: 아이콘 우클릭),설정에 '컴퓨터 켤 때 서버 알림 받기'가 생겼어요. 켜 두면 컴퓨터를 켤 때 런처가 조용히 기다려요"
               ],
     "history":  [
                     {
@@ -97,6 +97,12 @@
                         "version":  "1.2.8",
                         "notes":  [
                                       "런처에서 내 오늘의 퀘스트 진행도와 받을 보상을 볼 수 있어요,퀘스트는 이 PC에서 로그인한 계정 기준으로 보여요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.2.9",
+                        "notes":  [
+                                      "런처를 닫으면 오른쪽 아래 아이콘으로 숨어서, 서버가 열리면 윈도우 알림으로 알려 줘요 (완전히 끄기: 아이콘 우클릭),설정에 '컴퓨터 켤 때 서버 알림 받기'가 생겼어요. 켜 두면 컴퓨터를 켤 때 런처가 조용히 기다려요"
                                   ]
                     }
                 ]
