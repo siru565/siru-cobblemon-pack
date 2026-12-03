@@ -72,6 +72,11 @@ hash = "a75cf297961840cc64410470620e2e3ec9e7aa9b9a59e7da9f5202c421e0ba25"
 metafile = true
 
 [[files]]
+file = "mods/another-furniture.pw.toml"
+hash = "bc5bb9c17c071be6f2abb8f678a1f4f82252971070c8f9b2249169558999dc64"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5b999a65cbb3ca23957558a6985a0ae9a5b7e5e28e371222cef3825d0d7f85da"
 metafile = true
@@ -263,7 +268,7 @@ metafile = true
 
 [[files]]
 file = "mods/siru-tools-1.0.0.jar"
-hash = "a495d14bc81b145547003be66934243a4a327d4301a3fad6bea43ad11830ec44"
+hash = "885916dc0c5e1f2dc5cc3f488a398b5fbdac1e080ee9ca1140ecce362ac78750"
 
 [[files]]
 file = "mods/sodium.pw.toml"
