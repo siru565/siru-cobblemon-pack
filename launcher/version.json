@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.9",
-    "sha256":  "ea7e8b071f4393d9981f2858c4e4b090758c403eaf62a8e6692c1caead41cfd1",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/5f8a9bc02cf58878a38a11986770e009d6658d97/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.2.10",
+    "sha256":  "3e1ee0bf4c3ea296f0e30777406b60950df621c93f3a40d1fcd197ef2881ee41",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/a9602ee9720799a6c10ba2109064a2e505a8dc03/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "런처를 닫으면 오른쪽 아래 아이콘으로 숨어서, 서버가 열리면 윈도우 알림으로 알려 줘요 (완전히 끄기: 아이콘 우클릭),설정에 '컴퓨터 켤 때 서버 알림 받기'가 생겼어요. 켜 두면 컴퓨터를 켤 때 런처가 조용히 기다려요"
+                  "서버가 열리면 런처 디자인의 예쁜 알림 창이 오른쪽 아래에 떠요 ([게임 시작]을 누르면 바로 시작),'컴퓨터 켤 때 서버 알림 받기'가 기본으로 켜져요. 필요 없으면 설정에서 꺼 주세요"
               ],
     "history":  [
                     {
@@ -103,6 +103,12 @@
                         "version":  "1.2.9",
                         "notes":  [
                                       "런처를 닫으면 오른쪽 아래 아이콘으로 숨어서, 서버가 열리면 윈도우 알림으로 알려 줘요 (완전히 끄기: 아이콘 우클릭),설정에 '컴퓨터 켤 때 서버 알림 받기'가 생겼어요. 켜 두면 컴퓨터를 켤 때 런처가 조용히 기다려요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.2.10",
+                        "notes":  [
+                                      "서버가 열리면 런처 디자인의 예쁜 알림 창이 오른쪽 아래에 떠요 ([게임 시작]을 누르면 바로 시작),'컴퓨터 켤 때 서버 알림 받기'가 기본으로 켜져요. 필요 없으면 설정에서 꺼 주세요"
                                   ]
                     }
                 ]
