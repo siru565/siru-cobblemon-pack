@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.11",
-    "sha256":  "cb0d661cbc7866acfa525732193ce8dc8ad21925142dd662ac334ec5cc47e934",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/5a41d24c3b939ea6e93aa7693de50bfa0a19894d/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.2.12",
+    "sha256":  "37697fbc6e81376561b7935654b8978c563aa59e3e5e79e35d1e9033af9df309",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/ca9dd50d5bfd9118098b895eae430498de54d548/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "런처를 닫을 때 나오던 윈도우 알림을 런처 전용 알림 카드로 바꿨어요,서버 열림 알림도 런처 전용 카드로 떠요"
+                  "새 런처가 나오면 이제 자동으로 업데이트돼요 (게임 중일 땐 끝난 뒤에)"
               ],
     "history":  [
                     {
@@ -115,6 +115,12 @@
                         "version":  "1.2.11",
                         "notes":  [
                                       "런처를 닫을 때 나오던 윈도우 알림을 런처 전용 알림 카드로 바꿨어요,서버 열림 알림도 런처 전용 카드로 떠요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.2.12",
+                        "notes":  [
+                                      "새 런처가 나오면 이제 자동으로 업데이트돼요 (게임 중일 땐 끝난 뒤에)"
                                   ]
                     }
                 ]
