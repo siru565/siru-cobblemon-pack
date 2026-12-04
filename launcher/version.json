@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.12",
-    "sha256":  "37697fbc6e81376561b7935654b8978c563aa59e3e5e79e35d1e9033af9df309",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/ca9dd50d5bfd9118098b895eae430498de54d548/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.2.13",
+    "sha256":  "22d0bc2593217fbf9a0915acac0fa6d7d22d173c9b613b50c321dc42ad48eb1d",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/31c10f1bf0a4e6b56ad70c9735d24b02565aee9d/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "새 런처가 나오면 이제 자동으로 업데이트돼요 (게임 중일 땐 끝난 뒤에)"
+                  "컴퓨터 메모리가 12GB 이상이면 게임 메모리를 6GB로 올려요 (게임이 멈추며 튕기는 문제 줄이기)"
               ],
     "history":  [
                     {
@@ -121,6 +121,12 @@
                         "version":  "1.2.12",
                         "notes":  [
                                       "새 런처가 나오면 이제 자동으로 업데이트돼요 (게임 중일 땐 끝난 뒤에)"
+                                  ]
+                    },
+                    {
+                        "version":  "1.2.13",
+                        "notes":  [
+                                      "컴퓨터 메모리가 12GB 이상이면 게임 메모리를 6GB로 올려요 (게임이 멈추며 튕기는 문제 줄이기)"
                                   ]
                     }
                 ]
