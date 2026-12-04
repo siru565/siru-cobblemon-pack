@@ -212,6 +212,11 @@ hash = "0680f06b89e758286a3065f8704885b4d0a121954230e3993eb4a64e22a5ae37"
 metafile = true
 
 [[files]]
+file = "mods/iris.pw.toml"
+hash = "6ee94689dd67f0210e07feafac8140e8968bcbcd67defcfbdcd677cf78943900"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "fd56a0cff0fa0172c35309f52e7bf76731abde661b03977bc8380bba687cbe98"
 metafile = true
@@ -268,7 +273,7 @@ metafile = true
 
 [[files]]
 file = "mods/siru-tools-1.0.0.jar"
-hash = "c95ff2a224c3776804cce74f3e26e97f8c3adfcb7794a0e00071a8f4c3842e85"
+hash = "7f1b5aed2e6b0443efdda9313f0638eb780fb3384f0ebcf55581aa34c7160e31"
 
 [[files]]
 file = "mods/sodium.pw.toml"
@@ -353,6 +358,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/reshinificator.pw.toml"
 hash = "9406e3fe57c1f0936dfe85d9894ccb5d9e17da7ec30ae3d732fc36a29cc58630"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "dd2b23fc7c9523117c44e01d6b4ad918bb9a2d63e32d886e39bfc480dad84956"
 metafile = true
 
 [[files]]
