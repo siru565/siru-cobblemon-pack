@@ -207,6 +207,11 @@ hash = "f9d3e15228374aefc979badb43aced7bfbdce83f4303af53626cd8579d58046c"
 metafile = true
 
 [[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "2600fb5f2efa6dffd1bcc04eea4c2646c101da4320da0c88d5616d5c2f41a439"
+metafile = true
+
+[[files]]
 file = "mods/invmove.pw.toml"
 hash = "0680f06b89e758286a3065f8704885b4d0a121954230e3993eb4a64e22a5ae37"
 metafile = true
@@ -252,6 +257,11 @@ hash = "6507abf4b8a62f88641ff236e708e940268844f3c717e4c799c4848077b2f0bf"
 metafile = true
 
 [[files]]
+file = "mods/macaws-furniture.pw.toml"
+hash = "99deb2f3aa9cd5d7eff3dd58e8acbb32662cbd448a10fd588c166786200e3019"
+metafile = true
+
+[[files]]
 file = "mods/melody.pw.toml"
 hash = "427c044e99ad72d1574d46b50608b676e74e3f204ae3527deb8afcf572dfc63e"
 metafile = true
@@ -272,8 +282,13 @@ hash = "4132b283ca222811e8c834242b7e5dd87bb042596de71c0130bee7a6ba1d071e"
 metafile = true
 
 [[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "d3f633dd12cd039a4e58dd398d1c80a324b0d78b9da5b3972b69640bfed211ed"
+metafile = true
+
+[[files]]
 file = "mods/siru-tools-1.0.0.jar"
-hash = "2da5db342c45a150299bd76c4fb6394bf8e63214cc39d422f8816b968d16afcc"
+hash = "21596793fa51bc2400a198dbb64227d16a14b5a6dd9d34e8ac61c6ab1e161507"
 
 [[files]]
 file = "mods/sodium.pw.toml"
