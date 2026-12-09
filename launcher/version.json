@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.13",
-    "sha256":  "22d0bc2593217fbf9a0915acac0fa6d7d22d173c9b613b50c321dc42ad48eb1d",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/31c10f1bf0a4e6b56ad70c9735d24b02565aee9d/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.2.14",
+    "sha256":  "d457447670d6499ff5b56de54ad2973c13f4c69e1697074cca39dff879929a7b",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/e07527bb37504ebaf8697a16466fa38a701d15bb/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "컴퓨터 메모리가 12GB 이상이면 게임 메모리를 6GB로 올려요 (게임이 멈추며 튕기는 문제 줄이기)"
+                  "서버 열림 알림이 윈도우 알림 대신 항상 런처 알림으로 떠요"
               ],
     "history":  [
                     {
@@ -127,6 +127,12 @@
                         "version":  "1.2.13",
                         "notes":  [
                                       "컴퓨터 메모리가 12GB 이상이면 게임 메모리를 6GB로 올려요 (게임이 멈추며 튕기는 문제 줄이기)"
+                                  ]
+                    },
+                    {
+                        "version":  "1.2.14",
+                        "notes":  [
+                                      "서버 열림 알림이 윈도우 알림 대신 항상 런처 알림으로 떠요"
                                   ]
                     }
                 ]
