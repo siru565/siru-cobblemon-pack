@@ -288,7 +288,7 @@ metafile = true
 
 [[files]]
 file = "mods/siru-tools-1.0.0.jar"
-hash = "fa3f3df335e9d5cf2773800efd139a1a58721817f77d488a547e48aa955b44c0"
+hash = "16042e18d298f5f11217203b7fae93d9e6a97b168185cb22a6c53d00ccbdd4ef"
 
 [[files]]
 file = "mods/sodium.pw.toml"
