@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.15",
-    "sha256":  "16fda514e2569f9f8d10f70f0b38c21995a541da7003d878c40a216296a4f809",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/7ccb5e6d0146e000dd3b31fc9caf10425ccfb4b7/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.2.16",
+    "sha256":  "d15a56aa3bb5839850f1aa7cdc233b8c5e4dbf83efd31ead38a350e2501b8abd",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/0a584dd8caa1ed239ccb2a598d4088f5d212abda/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "런처가 혼자 업데이트하지 않아요. [업데이트] 버튼을 누를 때만 받아요,첫 화면 새 디자인: 큰 제목, 소식 배너, 오늘의 퀘스트, 게임 시작 버튼"
+                  "런처를 켤 때마다 큰 포켓몬이 랜덤으로 나와요"
               ],
     "history":  [
                     {
@@ -139,6 +139,12 @@
                         "version":  "1.2.15",
                         "notes":  [
                                       "런처가 혼자 업데이트하지 않아요. [업데이트] 버튼을 누를 때만 받아요,첫 화면 새 디자인: 큰 제목, 소식 배너, 오늘의 퀘스트, 게임 시작 버튼"
+                                  ]
+                    },
+                    {
+                        "version":  "1.2.16",
+                        "notes":  [
+                                      "런처를 켤 때마다 큰 포켓몬이 랜덤으로 나와요"
                                   ]
                     }
                 ]
