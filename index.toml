@@ -162,6 +162,11 @@ hash = "1ea3547c4de9f968efebd4aacedf11dad00069eceb4ae46b2aeb365a6d998e6c"
 metafile = true
 
 [[files]]
+file = "mods/cobbreeding.pw.toml"
+hash = "1f99171b8e23441d463e890f02b7f6c023043a66f73db5d630fb491e1621742d"
+metafile = true
+
+[[files]]
 file = "mods/complete-cobblemon-collection-myths-and-legends-compat.pw.toml"
 hash = "504e1c016abd88c7c2a3420aa9250476c81cbf6bec4b94accfac2eddd2dfe008"
 metafile = true
@@ -288,7 +293,7 @@ metafile = true
 
 [[files]]
 file = "mods/siru-tools-1.0.0.jar"
-hash = "d2fb87098f1397f3b878f09df0084f91f5c00f85b0a540ab9f53cd55900fa6cd"
+hash = "393bbde0d7c79c018c4ee1f68dbd1f0ccd89fbc9320e2c56070ccc32beaab53b"
 
 [[files]]
 file = "mods/sodium.pw.toml"
