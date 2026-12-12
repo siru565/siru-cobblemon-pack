@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.14",
-    "sha256":  "d457447670d6499ff5b56de54ad2973c13f4c69e1697074cca39dff879929a7b",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/e07527bb37504ebaf8697a16466fa38a701d15bb/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.2.15",
+    "sha256":  "16fda514e2569f9f8d10f70f0b38c21995a541da7003d878c40a216296a4f809",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/7ccb5e6d0146e000dd3b31fc9caf10425ccfb4b7/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "서버 열림 알림이 윈도우 알림 대신 항상 런처 알림으로 떠요"
+                  "런처가 혼자 업데이트하지 않아요. [업데이트] 버튼을 누를 때만 받아요,첫 화면 새 디자인: 큰 제목, 소식 배너, 오늘의 퀘스트, 게임 시작 버튼"
               ],
     "history":  [
                     {
@@ -133,6 +133,12 @@
                         "version":  "1.2.14",
                         "notes":  [
                                       "서버 열림 알림이 윈도우 알림 대신 항상 런처 알림으로 떠요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.2.15",
+                        "notes":  [
+                                      "런처가 혼자 업데이트하지 않아요. [업데이트] 버튼을 누를 때만 받아요,첫 화면 새 디자인: 큰 제목, 소식 배너, 오늘의 퀘스트, 게임 시작 버튼"
                                   ]
                     }
                 ]
