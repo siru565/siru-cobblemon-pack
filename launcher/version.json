@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.16",
-    "sha256":  "d15a56aa3bb5839850f1aa7cdc233b8c5e4dbf83efd31ead38a350e2501b8abd",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/0a584dd8caa1ed239ccb2a598d4088f5d212abda/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.2.17",
+    "sha256":  "299c5965da856ecff9024c30303d7f2ef585f8e283fc7b77e31a82f9938c3eda",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/e4b01e5c561dab4aa83272b9a36080b07984e7f2/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "런처를 켤 때마다 큰 포켓몬이 랜덤으로 나와요"
+                  "서버가 다시 열리면 오른쪽 아래 '서버 열림' 알림이 더 확실하게 떠요"
               ],
     "history":  [
                     {
@@ -145,6 +145,12 @@
                         "version":  "1.2.16",
                         "notes":  [
                                       "런처를 켤 때마다 큰 포켓몬이 랜덤으로 나와요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.2.17",
+                        "notes":  [
+                                      "서버가 다시 열리면 오른쪽 아래 '서버 열림' 알림이 더 확실하게 떠요"
                                   ]
                     }
                 ]
