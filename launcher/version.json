@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.1",
-    "sha256":  "1e77d93ba218f7a99865ba295a767a48ba852642c99f32b1f475ec4bc985b16d",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/34634067a77b1642f425b0cb6fa84dba9860fdbd/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.4.2",
+    "sha256":  "11b1bd2a9c118cbb0a2f3b8fc3ec08dddf360232c27f2be5063926ee5f57a9cb",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/c0cbcf01404184df339ad3312d8329a8ca0aa584/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "업데이트 확인이 더 빨라졌어요 (2분마다, 트레이에서 창을 열 때도),메이플 화면: 본캐 카드(월드 · 직업군 아이콘), 몬스터 61종"
+                  "메이플 화면: 본캐 카드가 소식창에 가리지 않게 시작 버튼 위로 옮김"
               ],
     "history":  [
                     {
@@ -181,6 +181,12 @@
                         "version":  "1.4.1",
                         "notes":  [
                                       "업데이트 확인이 더 빨라졌어요 (2분마다, 트레이에서 창을 열 때도),메이플 화면: 본캐 카드(월드 · 직업군 아이콘), 몬스터 61종"
+                                  ]
+                    },
+                    {
+                        "version":  "1.4.2",
+                        "notes":  [
+                                      "메이플 화면: 본캐 카드가 소식창에 가리지 않게 시작 버튼 위로 옮김"
                                   ]
                     }
                 ]
