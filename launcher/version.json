@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.0",
-    "sha256":  "14f4695cace7d22f6f0f6f1cbf73b8d7fd7d448575a4fee41a963b0a9414ebac",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/3379d6df8de94822555ca29df371eabc2f93ad64/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.4.1",
+    "sha256":  "1e77d93ba218f7a99865ba295a767a48ba852642c99f32b1f475ec4bc985b16d",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/34634067a77b1642f425b0cb6fa84dba9860fdbd/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "메이플 화면에 가을 배경(낮/밤)과 떨어지는 단풍잎, 걸어 다니는 메이플 몬스터가 생겼어요,소식이 게임별로 나뉘어요. 런처 소식은 두 화면에 같이 보여요,메이플 화면에서도 런처 업데이트 버튼이 보여요,메이플 도우미에서 본캐를 지정하면 캐릭터가 크게, 숨 쉬듯 움직여요"
+                  "업데이트 확인이 더 빨라졌어요 (2분마다, 트레이에서 창을 열 때도),메이플 화면: 본캐 카드(월드 · 직업군 아이콘), 몬스터 61종"
               ],
     "history":  [
                     {
@@ -175,6 +175,12 @@
                         "version":  "1.4.0",
                         "notes":  [
                                       "메이플 화면에 가을 배경(낮/밤)과 떨어지는 단풍잎, 걸어 다니는 메이플 몬스터가 생겼어요,소식이 게임별로 나뉘어요. 런처 소식은 두 화면에 같이 보여요,메이플 화면에서도 런처 업데이트 버튼이 보여요,메이플 도우미에서 본캐를 지정하면 캐릭터가 크게, 숨 쉬듯 움직여요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.4.1",
+                        "notes":  [
+                                      "업데이트 확인이 더 빨라졌어요 (2분마다, 트레이에서 창을 열 때도),메이플 화면: 본캐 카드(월드 · 직업군 아이콘), 몬스터 61종"
                                   ]
                     }
                 ]
