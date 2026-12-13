@@ -1,9 +1,9 @@
 {
-    "version":  "1.4.2",
-    "sha256":  "11b1bd2a9c118cbb0a2f3b8fc3ec08dddf360232c27f2be5063926ee5f57a9cb",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/c0cbcf01404184df339ad3312d8329a8ca0aa584/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.4.3",
+    "sha256":  "a774c586721aafa84731ca7385415637bb92cd877534af5eeeec091c460b1195",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/898409ed56b75731fdcee1ef389773d128d772ef/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "메이플 화면: 본캐 카드가 소식창에 가리지 않게 시작 버튼 위로 옮김"
+                  "메이플 화면: 소식 배너 몬스터가 글자를 가리지 않게 크기 맞춤"
               ],
     "history":  [
                     {
@@ -187,6 +187,12 @@
                         "version":  "1.4.2",
                         "notes":  [
                                       "메이플 화면: 본캐 카드가 소식창에 가리지 않게 시작 버튼 위로 옮김"
+                                  ]
+                    },
+                    {
+                        "version":  "1.4.3",
+                        "notes":  [
+                                      "메이플 화면: 소식 배너 몬스터가 글자를 가리지 않게 크기 맞춤"
                                   ]
                     }
                 ]
