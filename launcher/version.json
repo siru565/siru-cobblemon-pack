@@ -1,17 +1,11 @@
 {
-    "version":  "1.4.4",
-    "sha256":  "97e4b4b07a8aca08c756b4ae1fe6aaeaab99a6e74139bbbb1865bacb5d5666ad",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/1be7c303828b62b2f5c5fa67500495ad15deb983/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.4.5",
+    "sha256":  "2098882edd1a179aecb25889631e34b6117cc79b0193aacce379f00118799687",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/9e337e9050e2ab87edc97c0268d28f488ba64d98/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "메이플 화면: 본캐가 바닥에 붙어 서 있게 내림"
+                  "소식 배너 포켓몬 위치를 오른쪽으로 다듬음,메이플 화면: 본캐가 없을 때 단풍잎 아래 안내"
               ],
     "history":  [
-                    {
-                        "version":  "1.1.1",
-                        "notes":  [
-                                      "게임을 끄거나 런처를 켜 둔 채로 있어도 새 버전을 확인해요"
-                                  ]
-                    },
                     {
                         "version":  "1.1.2",
                         "notes":  [
@@ -193,6 +187,12 @@
                         "version":  "1.4.4",
                         "notes":  [
                                       "메이플 화면: 본캐가 바닥에 붙어 서 있게 내림"
+                                  ]
+                    },
+                    {
+                        "version":  "1.4.5",
+                        "notes":  [
+                                      "소식 배너 포켓몬 위치를 오른쪽으로 다듬음,메이플 화면: 본캐가 없을 때 단풍잎 아래 안내"
                                   ]
                     }
                 ]
