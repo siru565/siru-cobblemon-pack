@@ -1,9 +1,9 @@
 {
-    "version":  "1.3.0",
-    "sha256":  "4c6b8f4c210201d3fff4c0db066820b1b0fb7637b9e88a25fc51b36adffa0b41",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/88f277ebca8ba7b82b4fc81fae62c36276645eee/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.3.1",
+    "sha256":  "faefbd3c7cb8c4910da9c590bf8eb4c538e79da6cb0a04d0db3f7565b2243941",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/abac3077043ebc6add49d50664d9bbb079f744aa/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "런처 이름이 '시루 런처'로 바뀌었어요. 바탕화면 바로가기도 새 이름으로 바뀌어요,왼쪽 메뉴에서 게임을 고를 수 있어요 (메이플 도우미는 준비 중),시루 마스코트 새 아이콘"
+                  "메이플 화면의 단풍잎 그림이 새로 바뀌었어요,메이플 도우미가 나오면 메이플 화면에 내 본캐 캐릭터가 보여요"
               ],
     "history":  [
                     {
@@ -157,6 +157,12 @@
                         "version":  "1.3.0",
                         "notes":  [
                                       "런처 이름이 '시루 런처'로 바뀌었어요. 바탕화면 바로가기도 새 이름으로 바뀌어요,왼쪽 메뉴에서 게임을 고를 수 있어요 (메이플 도우미는 준비 중),시루 마스코트 새 아이콘"
+                                  ]
+                    },
+                    {
+                        "version":  "1.3.1",
+                        "notes":  [
+                                      "메이플 화면의 단풍잎 그림이 새로 바뀌었어요,메이플 도우미가 나오면 메이플 화면에 내 본캐 캐릭터가 보여요"
                                   ]
                     }
                 ]
