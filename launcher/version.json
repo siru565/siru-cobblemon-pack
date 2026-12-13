@@ -1,17 +1,11 @@
 {
-    "version":  "1.4.3",
-    "sha256":  "a774c586721aafa84731ca7385415637bb92cd877534af5eeeec091c460b1195",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/898409ed56b75731fdcee1ef389773d128d772ef/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.4.4",
+    "sha256":  "97e4b4b07a8aca08c756b4ae1fe6aaeaab99a6e74139bbbb1865bacb5d5666ad",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/1be7c303828b62b2f5c5fa67500495ad15deb983/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "메이플 화면: 소식 배너 몬스터가 글자를 가리지 않게 크기 맞춤"
+                  "메이플 화면: 본캐가 바닥에 붙어 서 있게 내림"
               ],
     "history":  [
-                    {
-                        "version":  "1.1.0",
-                        "notes":  [
-                                      "런처에 업데이트 버튼이 생겼어요"
-                                  ]
-                    },
                     {
                         "version":  "1.1.1",
                         "notes":  [
@@ -193,6 +187,12 @@
                         "version":  "1.4.3",
                         "notes":  [
                                       "메이플 화면: 소식 배너 몬스터가 글자를 가리지 않게 크기 맞춤"
+                                  ]
+                    },
+                    {
+                        "version":  "1.4.4",
+                        "notes":  [
+                                      "메이플 화면: 본캐가 바닥에 붙어 서 있게 내림"
                                   ]
                     }
                 ]
