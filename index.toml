@@ -293,7 +293,7 @@ metafile = true
 
 [[files]]
 file = "mods/siru-tools-1.0.0.jar"
-hash = "47a1bf73b6fd902eebb5d92d840a003c26918e7ffbf3a8306e6899c121584aa2"
+hash = "aa9a50f2b29ccf6553b77556f48ed561480b566b2fb1c90801518d0545a185ed"
 
 [[files]]
 file = "mods/sodium.pw.toml"
@@ -397,7 +397,7 @@ metafile = true
 
 [[files]]
 file = "world/datapacks/siru-balance.zip"
-hash = "21462370a9d9250d091a387a58e6a37148db54c293a17cda966e6e325f044e49"
+hash = "02e5e9bbeb037eecfa346eac98fd65a4a9814a8d58fdbbead47b9ae6197d669f"
 
 [[files]]
 file = "world/datapacks/siru-raids.zip"
