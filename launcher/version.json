@@ -1,17 +1,11 @@
 {
-    "version":  "1.4.7",
-    "sha256":  "daf66e32fe317e158dca3fe3c085a1110011d80d2f6f8c52c2fdf4cb31561a49",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/49bd0590af1e8d481252677520097b3a5d17c72d/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.4.8",
+    "sha256":  "66461e5598d9718a587063b8018afe1bc5acbe0f2c5d6e2ed8a06824e7ddbb3c",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/61097819d8876572784b4de4ca157edd12784641/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "켤 때마다 빈 업데이트 완료 창이 뜨던 문제를 고쳤어요,메이플 화면: 테스트 코드를 받은 사람은 설정에 코드를 넣고 메이플 유틸을 받을 수 있어요"
+                  "메이플 화면: 테스트 코드를 한글 자판으로 치거나 비슷한 글자(S와 5, G와 6)로 넣어도 알아들어요"
               ],
     "history":  [
-                    {
-                        "version":  "1.1.4",
-                        "notes":  [
-                                      "서버 주소를 묻는 창을 없앴어요"
-                                  ]
-                    },
                     {
                         "version":  "1.2.0",
                         "notes":  [
@@ -192,6 +186,12 @@
                         "version":  "1.4.7",
                         "notes":  [
                                       "켤 때마다 빈 업데이트 완료 창이 뜨던 문제를 고쳤어요,메이플 화면: 테스트 코드를 받은 사람은 설정에 코드를 넣고 메이플 유틸을 받을 수 있어요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.4.8",
+                        "notes":  [
+                                      "메이플 화면: 테스트 코드를 한글 자판으로 치거나 비슷한 글자(S와 5, G와 6)로 넣어도 알아들어요"
                                   ]
                     }
                 ]
