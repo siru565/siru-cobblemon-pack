@@ -1,20 +1,11 @@
 {
-    "version":  "1.4.8",
-    "sha256":  "66461e5598d9718a587063b8018afe1bc5acbe0f2c5d6e2ed8a06824e7ddbb3c",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/61097819d8876572784b4de4ca157edd12784641/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.4.9",
+    "sha256":  "962308bd9bf784e20fcc014ced8876ff36a223be8a4df2162235a5ab5b1f54b4",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/3fb77631b9a1b22a7a1d37808836541a32103012/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "메이플 화면: 테스트 코드를 한글 자판으로 치거나 비슷한 글자(S와 5, G와 6)로 넣어도 알아들어요"
+                  "메이플 유틸이 켜져 있어도 업데이트를 누르면 자동으로 껐다가 새 버전으로 다시 켜 줘요"
               ],
     "history":  [
-                    {
-                        "version":  "1.2.0",
-                        "notes":  [
-                                      "업데이트할 때 바뀐 점을 보여주는 패치노트 창이 생겼어요",
-                                      "서버 주소를 묻는 창이 더 이상 뜨지 않아요",
-                                      "CobbleMotion과 미니맵 아이콘 리소스팩이 자동으로 켜져요",
-                                      "런처를 켜 둔 채로 있어도 새 버전을 알아서 확인해요"
-                                  ]
-                    },
                     {
                         "version":  "1.2.1",
                         "notes":  [
@@ -192,6 +183,12 @@
                         "version":  "1.4.8",
                         "notes":  [
                                       "메이플 화면: 테스트 코드를 한글 자판으로 치거나 비슷한 글자(S와 5, G와 6)로 넣어도 알아들어요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.4.9",
+                        "notes":  [
+                                      "메이플 유틸이 켜져 있어도 업데이트를 누르면 자동으로 껐다가 새 버전으로 다시 켜 줘요"
                                   ]
                     }
                 ]
