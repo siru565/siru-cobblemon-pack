@@ -1,18 +1,11 @@
 {
-    "version":  "1.4.12",
-    "sha256":  "00fc99e49a7a0ff3323981efc14a3969dd8effa8f299d52d026afca9a87b91a3",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/4141db9a753e045503103c2badd2b1f06667059f/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.4.13",
+    "sha256":  "dd65b33c533f4a5236b01fbecf403c21fbe04eccf03e38afc7c99c2001c1346e",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/e6bfc42e1771fa5fe911fe44718f2d77cd704a36/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "메이플 화면에도 이번 업데이트 큰 제목과 패치노트 버튼이 생겼어요"
+                  "메이플 화면 버튼이 [설치] · [실행]으로 바뀌었어요"
               ],
     "history":  [
-                    {
-                        "version":  "1.2.4",
-                        "notes":  [
-                                      "런처 왼쪽 위에 런처 버전이 보여요",
-                                      "런처 아래 포켓몬이 60마리 중에서 무작위로 나와요"
-                                  ]
-                    },
                     {
                         "version":  "1.2.5",
                         "notes":  [
@@ -188,6 +181,12 @@
                         "version":  "1.4.12",
                         "notes":  [
                                       "메이플 화면에도 이번 업데이트 큰 제목과 패치노트 버튼이 생겼어요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.4.13",
+                        "notes":  [
+                                      "메이플 화면 버튼이 [설치] · [실행]으로 바뀌었어요"
                                   ]
                     }
                 ]
