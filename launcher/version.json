@@ -1,9 +1,9 @@
 {
     "version":  "1.4.10",
-    "sha256":  "1ba52a8adfb6b41b58d3f05629b91c529de5c2627745ec5c60f18e8d5dcb232e",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/7960c5c3f3f82394c4311b736ef4c91badd50c18/launcher/SiruCobblemonLauncher.exe",
+    "sha256":  "7ecf36d52af48b8303aa75aee963e524a6796de98a98d6f2f83ffb8126e1804c",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/bb04a0c430390dddb638aa6470991e028dfbfdbe/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "왼쪽 메이플 버튼에 메이플 유틸 전용 아이콘"
+                  "메이플 유틸을 테스트 코드 없이 누구나 받을 수 있어요,런처 창이 열려 있을 때 오른쪽 아래 아이콘 우클릭 메뉴가 안 뜨던 문제를 고쳤어요"
               ],
     "history":  [
                     {
@@ -187,7 +187,7 @@
                     {
                         "version":  "1.4.10",
                         "notes":  [
-                                      "왼쪽 메이플 버튼에 메이플 유틸 전용 아이콘"
+                                      "메이플 유틸을 테스트 코드 없이 누구나 받을 수 있어요,런처 창이 열려 있을 때 오른쪽 아래 아이콘 우클릭 메뉴가 안 뜨던 문제를 고쳤어요"
                                   ]
                     }
                 ]
