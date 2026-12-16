@@ -1,20 +1,11 @@
 {
-    "version":  "1.4.13",
-    "sha256":  "dd65b33c533f4a5236b01fbecf403c21fbe04eccf03e38afc7c99c2001c1346e",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/e6bfc42e1771fa5fe911fe44718f2d77cd704a36/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.4.14",
+    "sha256":  "b9c1ccf6c42cda28a721b2b12d6207243a1d943d441ff06855428cc8a68d83fa",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/fd328fb3ef468196b5f16ad67bdd338fdb987026/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "메이플 화면 버튼이 [설치] · [실행]으로 바뀌었어요"
+                  "새 런처가 나오면 업데이트 창에서 바로 받아요 (시작 버튼에서는 업데이트가 빠졌어요)"
               ],
     "history":  [
-                    {
-                        "version":  "1.2.5",
-                        "notes":  [
-                                      "소식이 게시판처럼 바뀌었어요. 누르면 전체 내용이 보여요",
-                                      "하늘을 나는 포켓몬이 추가됐어요",
-                                      "업데이트할 때 그동안의 패치노트를 모두 보여줘요",
-                                      "메뉴에 변경사항이 있어요"
-                                  ]
-                    },
                     {
                         "version":  "1.2.6",
                         "notes":  [
@@ -187,6 +178,12 @@
                         "version":  "1.4.13",
                         "notes":  [
                                       "메이플 화면 버튼이 [설치] · [실행]으로 바뀌었어요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.4.14",
+                        "notes":  [
+                                      "새 런처가 나오면 업데이트 창에서 바로 받아요 (시작 버튼에서는 업데이트가 빠졌어요)"
                                   ]
                     }
                 ]
