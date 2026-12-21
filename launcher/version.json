@@ -1,17 +1,11 @@
 {
-    "version":  "1.4.14",
-    "sha256":  "b9c1ccf6c42cda28a721b2b12d6207243a1d943d441ff06855428cc8a68d83fa",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/fd328fb3ef468196b5f16ad67bdd338fdb987026/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.5.0",
+    "sha256":  "07e52d047f85d49a531b772636a24be503b2a61957cd3d689f1e2904de991467",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/4309afa0f7e7fc4b2bfdcbaf5006ecc4288dd100/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "새 런처가 나오면 업데이트 창에서 바로 받아요 (시작 버튼에서는 업데이트가 빠졌어요)"
+                  "구글 계정 로그인이 생겼어요 (처음 한 번만),다른 PC에서도 런처 설정이 따라와요,런처 로고가 새로 바뀌었어요,왼쪽 메뉴에 시루 RPG 칸이 생겼어요 (아직 개발 중)"
               ],
     "history":  [
-                    {
-                        "version":  "1.2.6",
-                        "notes":  [
-                                      "서버가 점검 중일 때 런처에 '서버 점검 중'으로 표시돼요"
-                                  ]
-                    },
                     {
                         "version":  "1.2.7",
                         "notes":  [
@@ -184,6 +178,12 @@
                         "version":  "1.4.14",
                         "notes":  [
                                       "새 런처가 나오면 업데이트 창에서 바로 받아요 (시작 버튼에서는 업데이트가 빠졌어요)"
+                                  ]
+                    },
+                    {
+                        "version":  "1.5.0",
+                        "notes":  [
+                                      "구글 계정 로그인이 생겼어요 (처음 한 번만),다른 PC에서도 런처 설정이 따라와요,런처 로고가 새로 바뀌었어요,왼쪽 메뉴에 시루 RPG 칸이 생겼어요 (아직 개발 중)"
                                   ]
                     }
                 ]
