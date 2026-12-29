@@ -1,17 +1,11 @@
 {
-    "version":  "1.6.1",
-    "sha256":  "fadb3438a74c090387ea6de6c4c3ff1f7a7685dde6fb5fc9e0239ad830a0a850",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/c3722d26f140952e52d7ddd75230b949296d4a45/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.7.0",
+    "sha256":  "baf8375508e35629a61121454bb5de501ba8887b11c891cbe878fae725d9d701",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/244efc43eb25bc94068e1a746a99f9b1c37e1de3/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "미니게임 화면: 게임 카드 줄과 게임패드 아이콘"
+                  "소식이 올라오면 런처를 다시 켜지 않아도 바로 보여요,미니게임 카드가 왼쪽 판을 덮던 문제를 고쳤어요"
               ],
     "history":  [
-                    {
-                        "version":  "1.2.9",
-                        "notes":  [
-                                      "런처를 닫으면 오른쪽 아래 아이콘으로 숨어서, 서버가 열리면 윈도우 알림으로 알려 줘요 (완전히 끄기: 아이콘 우클릭),설정에 '컴퓨터 켤 때 서버 알림 받기'가 생겼어요. 켜 두면 컴퓨터를 켤 때 런처가 조용히 기다려요"
-                                  ]
-                    },
                     {
                         "version":  "1.2.10",
                         "notes":  [
@@ -184,6 +178,12 @@
                         "version":  "1.6.1",
                         "notes":  [
                                       "미니게임 화면: 게임 카드 줄과 게임패드 아이콘"
+                                  ]
+                    },
+                    {
+                        "version":  "1.7.0",
+                        "notes":  [
+                                      "소식이 올라오면 런처를 다시 켜지 않아도 바로 보여요,미니게임 카드가 왼쪽 판을 덮던 문제를 고쳤어요"
                                   ]
                     }
                 ]
