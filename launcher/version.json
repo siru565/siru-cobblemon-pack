@@ -1,17 +1,11 @@
 {
-    "version":  "1.6.0",
-    "sha256":  "bedf5a1a5d8b2184ab2f4cd33886505655efebc73aa6aae3ec209b7231d32c04",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/11cbb7a109286cbf6d292777e7a5284bda318459/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.6.1",
+    "sha256":  "fadb3438a74c090387ea6de6c4c3ff1f7a7685dde6fb5fc9e0239ad830a0a850",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/c3722d26f140952e52d7ddd75230b949296d4a45/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "코블몬 서버가 끝나고 미니게임 서버 칸이 생겼어요,왼쪽 메뉴의 '미니' 칸에서 들어가요 (지금은 준비 중),코블몬 버튼은 회색으로 꺼져 있어요"
+                  "미니게임 화면: 게임 카드 줄과 게임패드 아이콘"
               ],
     "history":  [
-                    {
-                        "version":  "1.2.8",
-                        "notes":  [
-                                      "런처에서 내 오늘의 퀘스트 진행도와 받을 보상을 볼 수 있어요,퀘스트는 이 PC에서 로그인한 계정 기준으로 보여요"
-                                  ]
-                    },
                     {
                         "version":  "1.2.9",
                         "notes":  [
@@ -184,6 +178,12 @@
                         "version":  "1.6.0",
                         "notes":  [
                                       "코블몬 서버가 끝나고 미니게임 서버 칸이 생겼어요,왼쪽 메뉴의 '미니' 칸에서 들어가요 (지금은 준비 중),코블몬 버튼은 회색으로 꺼져 있어요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.6.1",
+                        "notes":  [
+                                      "미니게임 화면: 게임 카드 줄과 게임패드 아이콘"
                                   ]
                     }
                 ]
