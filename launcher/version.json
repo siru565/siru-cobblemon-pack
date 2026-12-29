@@ -1,17 +1,11 @@
 {
-    "version":  "1.5.0",
-    "sha256":  "07e52d047f85d49a531b772636a24be503b2a61957cd3d689f1e2904de991467",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/4309afa0f7e7fc4b2bfdcbaf5006ecc4288dd100/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.6.0",
+    "sha256":  "bedf5a1a5d8b2184ab2f4cd33886505655efebc73aa6aae3ec209b7231d32c04",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/11cbb7a109286cbf6d292777e7a5284bda318459/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "구글 계정 로그인이 생겼어요 (처음 한 번만),다른 PC에서도 런처 설정이 따라와요,런처 로고가 새로 바뀌었어요,왼쪽 메뉴에 시루 RPG 칸이 생겼어요 (아직 개발 중)"
+                  "코블몬 서버가 끝나고 미니게임 서버 칸이 생겼어요,왼쪽 메뉴의 '미니' 칸에서 들어가요 (지금은 준비 중),코블몬 버튼은 회색으로 꺼져 있어요"
               ],
     "history":  [
-                    {
-                        "version":  "1.2.7",
-                        "notes":  [
-                                      "런처 오른쪽 위에 낮/밤 배경 바꾸기 버튼이 생겼어요 (게임 G 메뉴도 같이 바뀌어요)"
-                                  ]
-                    },
                     {
                         "version":  "1.2.8",
                         "notes":  [
@@ -184,6 +178,12 @@
                         "version":  "1.5.0",
                         "notes":  [
                                       "구글 계정 로그인이 생겼어요 (처음 한 번만),다른 PC에서도 런처 설정이 따라와요,런처 로고가 새로 바뀌었어요,왼쪽 메뉴에 시루 RPG 칸이 생겼어요 (아직 개발 중)"
+                                  ]
+                    },
+                    {
+                        "version":  "1.6.0",
+                        "notes":  [
+                                      "코블몬 서버가 끝나고 미니게임 서버 칸이 생겼어요,왼쪽 메뉴의 '미니' 칸에서 들어가요 (지금은 준비 중),코블몬 버튼은 회색으로 꺼져 있어요"
                                   ]
                     }
                 ]
