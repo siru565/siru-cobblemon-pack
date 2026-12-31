@@ -1,19 +1,12 @@
 {
-    "version":  "1.11.0",
-    "sha256":  "d48ac7195a9124fc40855e561af74e493cb4bda6eec06b9dfa8c92eed43c51a0",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/630d28eb2ffb41de0ffa37b0a27d65f15bbf5896/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.11.1",
+    "sha256":  "b94e0ef4bcd1d11bdc73cd3eff703a5f71759e66c9aa34974139711f97e83717",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/6fc93df08616cd0da870b9a5670b1a9c876fe548/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "미니게임 화면이 새로 바뀌었어요. 오른쪽에서 게임을 고르면 화면이 그 게임의 섬으로 바뀌어요",
-                  "미니게임 6개가 열렸어요. 방을 만들고 친구와 같이 시작해요",
-                  "낮과 밤 배경이 새로 생겼어요"
+                  "다운로드가 99%쯤에서 멈춘 것처럼 오래 걸리던 문제를 고쳤어요",
+                  "업데이트가 있을 때도 마이크로소프트 계정 연결 버튼이 보여요"
               ],
     "history":  [
-                    {
-                        "version":  "1.2.17",
-                        "notes":  [
-                                      "서버가 다시 열리면 오른쪽 아래 '서버 열림' 알림이 더 확실하게 떠요"
-                                  ]
-                    },
                     {
                         "version":  "1.3.0",
                         "notes":  [
@@ -200,6 +193,13 @@
                                       "미니게임 화면이 새로 바뀌었어요. 오른쪽에서 게임을 고르면 화면이 그 게임의 섬으로 바뀌어요",
                                       "미니게임 6개가 열렸어요. 방을 만들고 친구와 같이 시작해요",
                                       "낮과 밤 배경이 새로 생겼어요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.11.1",
+                        "notes":  [
+                                      "다운로드가 99%쯤에서 멈춘 것처럼 오래 걸리던 문제를 고쳤어요",
+                                      "업데이트가 있을 때도 마이크로소프트 계정 연결 버튼이 보여요"
                                   ]
                     }
                 ]
