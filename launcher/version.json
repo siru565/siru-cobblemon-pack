@@ -1,17 +1,13 @@
 {
-    "version":  "1.10.3",
-    "sha256":  "a682a3a546eb899049681942dca2df2af9ed02c78126ce7094b22c1eeeb7a601",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/7ac2a7b7e52136ff1a411b38dc06c72fcf7ce20e/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.11.0",
+    "sha256":  "d48ac7195a9124fc40855e561af74e493cb4bda6eec06b9dfa8c92eed43c51a0",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/630d28eb2ffb41de0ffa37b0a27d65f15bbf5896/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "게임을 켤 때 업데이트를 건너뛰고 예전 버전으로 켜지던 문제를 고쳤어요"
+                  "미니게임 화면이 새로 바뀌었어요. 오른쪽에서 게임을 고르면 화면이 그 게임의 섬으로 바뀌어요",
+                  "미니게임 6개가 열렸어요. 방을 만들고 친구와 같이 시작해요",
+                  "낮과 밤 배경이 새로 생겼어요"
               ],
     "history":  [
-                    {
-                        "version":  "1.2.16",
-                        "notes":  [
-                                      "런처를 켤 때마다 큰 포켓몬이 랜덤으로 나와요"
-                                  ]
-                    },
                     {
                         "version":  "1.2.17",
                         "notes":  [
@@ -196,6 +192,14 @@
                         "version":  "1.10.3",
                         "notes":  [
                                       "게임을 켤 때 업데이트를 건너뛰고 예전 버전으로 켜지던 문제를 고쳤어요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.11.0",
+                        "notes":  [
+                                      "미니게임 화면이 새로 바뀌었어요. 오른쪽에서 게임을 고르면 화면이 그 게임의 섬으로 바뀌어요",
+                                      "미니게임 6개가 열렸어요. 방을 만들고 친구와 같이 시작해요",
+                                      "낮과 밤 배경이 새로 생겼어요"
                                   ]
                     }
                 ]
