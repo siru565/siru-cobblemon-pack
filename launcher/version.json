@@ -1,19 +1,13 @@
 {
-    "version":  "1.9.0",
-    "sha256":  "5781757bdafadac81b30f314cc3105cbc7c2a833d448c577f5ed33a4e9f00f93",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/3e410d9899b2f21848817d07ffc4ebe29a842b7f/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.10.0",
+    "sha256":  "0aacc0e965b806b7aef017e88cd7973eee6f727da79b9e4545253d4e6b0da612",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/00234bf0083ffaf53c22045ff4ed8be9bcf1ced8/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "런처를 켜면 시루 로고가 먼저 뜨고 자연스럽게 열려요",
-                  "설정의 계정에서 마인크래프트를 로그아웃할 수 있어요",
-                  "설정의 계정에 메이플 본캐가 보여요. 넥슨 API 키를 런처에서 바로 넣고, 본캐도 골라요"
+                  "서버가 점검 중이면 게임 시작 버튼이 잠기고 \"점검 중\"으로 바뀌어요",
+                  "베타 테스터는 미니게임 시작 버튼 위에서 테스트판을 골라 받을 수 있어요",
+                  "마인크래프트 계정 연결 화면을 깔끔하게 정리했어요"
               ],
     "history":  [
-                    {
-                        "version":  "1.2.12",
-                        "notes":  [
-                                      "새 런처가 나오면 이제 자동으로 업데이트돼요 (게임 중일 땐 끝난 뒤에)"
-                                  ]
-                    },
                     {
                         "version":  "1.2.13",
                         "notes":  [
@@ -194,6 +188,14 @@
                                       "런처를 켜면 시루 로고가 먼저 뜨고 자연스럽게 열려요",
                                       "설정의 계정에서 마인크래프트를 로그아웃할 수 있어요",
                                       "설정의 계정에 메이플 본캐가 보여요. 넥슨 API 키를 런처에서 바로 넣고, 본캐도 골라요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.10.0",
+                        "notes":  [
+                                      "서버가 점검 중이면 게임 시작 버튼이 잠기고 \"점검 중\"으로 바뀌어요",
+                                      "베타 테스터는 미니게임 시작 버튼 위에서 테스트판을 골라 받을 수 있어요",
+                                      "마인크래프트 계정 연결 화면을 깔끔하게 정리했어요"
                                   ]
                     }
                 ]
