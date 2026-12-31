@@ -1,19 +1,12 @@
 {
-    "version":  "1.10.0",
-    "sha256":  "0aacc0e965b806b7aef017e88cd7973eee6f727da79b9e4545253d4e6b0da612",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/00234bf0083ffaf53c22045ff4ed8be9bcf1ced8/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.10.1",
+    "sha256":  "f062033a3c395d33663d56284562f5ac174d7777dd4ead7195b2826688ce5313",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/7d93e6171b70a9501fbedef8893d901b1088a9de/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "서버가 점검 중이면 게임 시작 버튼이 잠기고 \"점검 중\"으로 바뀌어요",
-                  "베타 테스터는 미니게임 시작 버튼 위에서 테스트판을 골라 받을 수 있어요",
-                  "마인크래프트 계정 연결 화면을 깔끔하게 정리했어요"
+                  "게임을 끈 뒤에 다른 프로그램 창이 뜨지 않아요",
+                  "게임이 오류로 꺼지면 런처가 알려 주고, 바로 다시 시작할 수 있어요"
               ],
     "history":  [
-                    {
-                        "version":  "1.2.13",
-                        "notes":  [
-                                      "컴퓨터 메모리가 12GB 이상이면 게임 메모리를 6GB로 올려요 (게임이 멈추며 튕기는 문제 줄이기)"
-                                  ]
-                    },
                     {
                         "version":  "1.2.14",
                         "notes":  [
@@ -196,6 +189,13 @@
                                       "서버가 점검 중이면 게임 시작 버튼이 잠기고 \"점검 중\"으로 바뀌어요",
                                       "베타 테스터는 미니게임 시작 버튼 위에서 테스트판을 골라 받을 수 있어요",
                                       "마인크래프트 계정 연결 화면을 깔끔하게 정리했어요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.10.1",
+                        "notes":  [
+                                      "게임을 끈 뒤에 다른 프로그램 창이 뜨지 않아요",
+                                      "게임이 오류로 꺼지면 런처가 알려 주고, 바로 다시 시작할 수 있어요"
                                   ]
                     }
                 ]
