@@ -1,17 +1,12 @@
 {
-    "version":  "1.11.4",
-    "sha256":  "ad30f5b82ba772a5565c1a6d5c8aa2d43ebabda0f4897f6b7625cec1adbd4d82",
-    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/28530c9de3e4b189e5f204d42f2c09f7738c2503/launcher/SiruCobblemonLauncher.exe",
+    "version":  "1.11.5",
+    "sha256":  "f949b099619ce329a1a079ba3ac9d52f7522659e4d03163ab3f9c188f507771d",
+    "url":  "https://raw.githubusercontent.com/siru565/siru-cobblemon-pack/2522bd6166892e4cded97f7c2026627054912b93/launcher/SiruCobblemonLauncher.exe",
     "notes":  [
-                  "업데이트를 다 받은 뒤에도 다운로드 창이 남아 있던 문제를 고쳤어요"
+                  "미니게임마다 새 아이콘이 생겼어요",
+                  "좀비 서바이벌 배경 그림이 생겼어요"
               ],
     "history":  [
-                    {
-                        "version":  "1.4.0",
-                        "notes":  [
-                                      "메이플 화면에 가을 배경(낮/밤)과 떨어지는 단풍잎, 걸어 다니는 메이플 몬스터가 생겼어요,소식이 게임별로 나뉘어요. 런처 소식은 두 화면에 같이 보여요,메이플 화면에서도 런처 업데이트 버튼이 보여요,메이플 도우미에서 본캐를 지정하면 캐릭터가 크게, 숨 쉬듯 움직여요"
-                                  ]
-                    },
                     {
                         "version":  "1.4.1",
                         "notes":  [
@@ -201,6 +196,13 @@
                         "version":  "1.11.4",
                         "notes":  [
                                       "업데이트를 다 받은 뒤에도 다운로드 창이 남아 있던 문제를 고쳤어요"
+                                  ]
+                    },
+                    {
+                        "version":  "1.11.5",
+                        "notes":  [
+                                      "미니게임마다 새 아이콘이 생겼어요",
+                                      "좀비 서바이벌 배경 그림이 생겼어요"
                                   ]
                     }
                 ]
